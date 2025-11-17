@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfólio Profissional - Desenvolvedor Web</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Dhiogo Antonio</h1>
+        <nav>
+            <a href="#home">Início</a>
+            <a href="#projetos">Projetos</a>
+            <a href="#contato">Contato</a>
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+        <h2>Desenvolvedor <span>Full Stack</span></h2>
+        <p>Crio sites, interfaces modernas, rápidas e responsivas. Aqui você encontra meus projetos profissionais desenvolvidos em HTML, CSS e PHP, incluindo landing pages e sistemas completos.</p>
+        <a href="#projetos" class="btn">Ver Projetos</a>
+    </section>
+
+    <section class="about" id="sobre" data-aos="fade-up" style="padding:4rem 5%; background:#141414;">
+        <h3 style="color:#b45cff; font-size:2.3rem; margin-bottom:1.5rem;">Sobre Mim</h3>
+        <p style="max-width:700px; opacity:0.85; line-height:1.7;">
+            Sou <strong>Dhiogo Antonio</strong>, desenvolvedor focado em HTML, CSS, PHP e Java Script. Crio experiências digitais profissionais,
+            rápidas e modernas, com foco em negócios locais, empresas e lojas que desejam destacar sua presença online.
+            Meu objetivo é transformar ideias em páginas funcionais e visualmente atraentes.
+        </p>
+    </section>
+
+    <section class="projects" id="projetos" id="projetos">
+        <h3>Projetos em Destaque</h3>
+        <div class="project-grid">
+
+            <div class="project-card">
+                <img src="projetos/pizzaria/img/logo.png" alt="Projeto Pizzaria">
+                <h4>Landing Page - Pizzaria</h4>
+                <p>Design moderno destacando cardápio, promoções e CTA para pedidos.</p>
+                <a class="btn" href="projetos/pizzaria/index.html" target="_blank">Ver Projeto</a>
+            </div>
+
+            <div class="project-card">
+                <img src="img/Captura de tela_17-11-2025_93744_127.0.0.1.jpeg" alt="">
+                <h4>Landing Page - Black Friday</h4>
+                <p>Página super chamativa com contagem regressiva e destaque para ofertas.</p>
+                <a class="btn" href="projetos/black-friday/index.html" target="_blank">Ver Projeto</a>
+            </div>
+
+            <div class="project-card">
+                <h4>Sistema de Login em PHP</h4>
+                <p>Autenticação segura com validação e banco de dados.</p>
+                <a class="btn" href="projetos/pagina-projeto.html" target="_blank">Ver Projeto</a>
+            </div>
+
+            <div class="project-card">
+                <h4>Catálogo de Produtos</h4>
+                <p>Exibe produtos dinamicamente usando PHP + MySQL.</p>
+                <a class="btn" href="projetos/pagina-projeto.html" target="_blank">Ver Projeto</a>
+            </div>
+
+        </div>
+    </section>
+
+    <footer id="contato" style="text-align:center; padding:2rem 0; opacity:0.8;">
+        <p>Desenvolvido por Dhiogo Antonio</p>
+        <div style="margin-top:1rem;">
+            <a href="https://wa.me/seunumero" style="color:#b45cff; margin:0 10px;">WhatsApp</a>
+            <a href="https://instagram.com/seuperfil" style="color:#b45cff; margin:0 10px;">Instagram</a>
+            <a href="https://github.com/seuperfil" style="color:#b45cff; margin:0 10px;">GitHub</a>
+        </div>
+    </footer>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+    <script>
+        AOS.init({ duration: 1200, once: true });
+    </script>
+</body>
+</html>

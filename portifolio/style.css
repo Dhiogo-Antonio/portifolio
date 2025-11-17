@@ -1,0 +1,127 @@
+* {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Poppins", sans-serif;
+        }
+
+        body {
+            background: #0f0f0f;
+            color: #fff;
+        }
+
+        header {
+            padding: 2rem 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        header h1 {
+            color: #b45cff;
+            font-size: 1.8rem;
+        }
+
+        nav a {
+            margin-left: 20px;
+            text-decoration: none;
+            color: #fff;
+            font-weight: 500;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #b45cff;
+        }
+
+        .hero {
+            padding: 6rem 5%;
+            text-align: left;
+        }
+
+        .hero h2 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+
+        .hero span {
+            color: #b45cff;
+        }
+
+        .hero p {
+            max-width: 600px;
+            opacity: 0.8;
+            margin-bottom: 2rem;
+        }
+
+        .btn {
+            padding: 0.9rem 1.6rem;
+            background: #b45cff;
+            border-radius: 8px;
+            color: #fff;
+            text-decoration: none;
+            font-weight: 600;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: #8b3ccc;
+        }
+
+        /* Projetos */
+        .projects {
+            padding: 4rem 5%;
+        }
+
+        .projects h3 {
+            font-size: 2.3rem;
+            margin-bottom: 2rem;
+            color: #b45cff;
+        }
+
+        .project-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .project-card {
+            background: #1a1a1a;
+            padding: 1.5rem;
+            border-radius: 12px;
+            transition: 0.3s;
+            border: 1px solid #2a2a2a;
+        }
+
+        .project-card:hover {
+            transform: translateY(-5px);
+            border-color: #b45cff;
+        }
+
+        
+        .project-card img {
+           width: 100%;
+           height: 180px;
+           object-fit: cover;
+           border-radius: 10px;
+           margin-bottom: 1rem;
+           border: 1px solid #2a2a2a;
+        }
+
+
+
+        .project-card h4 {
+            color: #b45cff;
+            margin-bottom: 0.5rem;
+        }
+
+        .project-card p {
+            opacity: 0.8;
+            margin-bottom: 1rem;
+        }
+
+        footer {
+            text-align: center;
+            padding: 2rem 0;
+            opacity: 0.6;
+        }

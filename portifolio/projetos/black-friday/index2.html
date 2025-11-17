@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Black Friday - Super Promoção de Tênis</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background: #0d0d0d;
+            color: #fff;
+        }
+
+        header {
+            width: 100%;
+            padding: 1.5rem 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: #000;
+            position: fixed;
+            top: 0;
+            left: 0;
+            z-index: 100;
+            border-bottom: 1px solid #222;
+        }
+
+        header h1 {
+            color: #ff0000;
+            font-size: 1.8rem;
+            font-weight: 700;
+        }
+
+        header nav a {
+            color: #fff;
+            text-decoration: none;
+            margin-left: 20px;
+            font-weight: 500;
+            transition: .3s;
+        }
+
+        header nav a:hover {
+            color: #ff0000;
+        }
+
+        .hero {
+            padding: 13rem 35% 13rem;
+            background: url('https://images.unsplash.com/photo-1762258344624-52d8c3b74c66?q=80&w=1632&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D') center/cover no-repeat;
+            position: relative;
+        }
+
+        .hero::after {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.65);
+        }
+
+        .hero-content {
+            position: relative;
+            max-width: 600px;
+            z-index: 2;
+        }
+
+        .hero h2 {
+            font-size: 3rem;
+            font-weight: 700;
+            color: #ff0000;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            margin: 1.2rem 0 2rem;
+            color: #e0e0e0;
+        }
+
+        .btn {
+            background: #ff0000;
+            padding: 1rem 2rem;
+            border-radius: 10px;
+            color: #fff;
+            text-decoration: none;
+            font-weight: 600;
+            transition: .3s;
+        }
+
+        .btn:hover {
+            background: #cc0000;
+        }
+
+        .offers {
+            padding: 5rem 5%;
+            text-align: center;
+        }
+
+        .offers h3 {
+            font-size: 2.5rem;
+            margin-bottom: 2rem;
+            color: #ff0000;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+        }
+
+        .card {
+            background: #111;
+            padding: 1.5rem;
+            border-radius: 12px;
+            border: 1px solid #222;
+            transition: .3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            border-color: #ff0000;
+        }
+
+        .card img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+
+        .card h4 {
+            margin-top: 1rem;
+            font-size: 1.3rem;
+            color: #ff0000;
+        }
+
+        .card p {
+            margin: .5rem 0 1rem;
+            color: #ccc;
+        }
+
+        .price {
+            font-size: 1.4rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+        }
+
+        footer {
+            padding: 2rem;
+            text-align: center;
+            color: #aaa;
+            margin-top: 4rem;
+            border-top: 1px solid #222;
+        }
+
+       
+    </style>
+
+</head>
+<body>
+
+<header>
+    <h1>BLACK FRIDAY</h1>
+    <nav>
+        <a href="#home">Início</a>
+        <a href="#ofertas">Ofertas</a>
+        <a href="#contato">Contato</a>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <div class="hero-content">
+        <h2>Super Promoção de Tênis</h2>
+        <p>Aproveite a maior Black Friday do ano! Descontos de até <strong>70%</strong> nos modelos mais vendidos.</p>
+        <a href="#ofertas" class="btn">Ver Ofertas</a>
+    </div>
+</section>
+<hr>
+<section class="offers" id="ofertas">
+    <h3>🔥 Ofertas Especiais 🔥</h3>
+
+    <div class="grid">
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=800&q=60" alt="Tênis Nike">
+            <h4>Nike Air Max</h4>
+            <p>Conforto e estilo com tecnologia Air.</p>
+            <div class="price">R$ 299,90 <del style="color:#777; font-size:14px;">R$ 899,90</del></div>
+            <a href="#" class="btn">Comprar Agora</a>
+        </div>
+
+        <div class="card">
+            <img src="https://assets.adidas.com/images/w_600,f_auto,q_auto/f97d22f5b3af403ab63a5ba083e9edef_9366/Ultraboost_Light_Shoes_White_GY9350.jpg" alt="Tênis Adidas">
+            <h4>Adidas Ultraboost</h4>
+            <p>O modelo mais procurado da Black Friday.</p>
+            <div class="price">R$ 349,90 <del style="color:#777; font-size:14px;">R$ 999,90</del></div>
+            <a href="#" class="btn">Comprar Agora</a>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1543508282-6319a3e2621f?auto=format&fit=crop&w=800&q=60" alt="Tênis Puma">
+            <h4>Puma Runner</h4>
+            <p>Leve e resistente para o dia a dia.</p>
+            <div class="price">R$ 219,90 <del style="color:#777; font-size:14px;">R$ 699,90</del></div>
+            <a href="#" class="btn">Comprar Agora</a>
+        </div>
+
+    </div>
+</section>
+
+<footer id="contato">
+    <p>Black Friday © 2025 — Todos os direitos reservados</p>
+</footer>
+
+</body>
+</html>
